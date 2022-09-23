@@ -10,7 +10,10 @@ In the UI the error looks like the following
 ## Solution
 
 Edit the Controller/EasyBackupController.php:
-Remove the line ` $manifest['git'] = str_replace(PHP_EOL, '', exec(self::CMD_GIT_HEAD));`.
+Remove the line 
+```php
+$manifest['git'] = str_replace(PHP_EOL, '', exec(self::CMD_GIT_HEAD));
+```
 
 Change the lines 
 ```php
