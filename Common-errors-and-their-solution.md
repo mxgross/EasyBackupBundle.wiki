@@ -1,4 +1,4 @@
-# easybackup.log says Failed to touch easy_backup
+# Failed to touch (create) file easy_backup.log or directory easy_backup
 
 ## Error Description
 
