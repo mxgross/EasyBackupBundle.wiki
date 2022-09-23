@@ -1,3 +1,15 @@
+# easybackup.log says Failed to touch easy_backup
+
+## Error Description
+
+The plugin initially tries to create the folder /var/www/kimai2/var/easy_backup/. Although the correct permission appears to be in place, in some cases this goes wrong. The error is then in the general kimai log´says e.g.:
+
+`[2022-09-14 14:39:16] request.CRITICAL: Uncaught PHP Exception Symfony\Component\Filesystem\Exception\IOException: "Failed to touch "/var/www/kimai2/var/easy_backup/easybackup.log"." at /var/www/kimai2/vendor/symfony/filesystem/Filesystem.php line 151 {"exception":"[object] (Symfony\\Component\\Filesystem\\Exception\\IOException(code: 0): Failed to touch \"/var/www/kimai2/var/easy_backup/easybackup.log\". at /var/www/kimai2/vendor/symfony/filesystem/Filesystem.php:151)"} []`
+
+## Solution
+
+Just create the folder /var/www/kimai2/var/easy_backup/ by yourself and refresh the status page.
+
 # git rev-parse HEAD command fails
 
 ## Error Description
