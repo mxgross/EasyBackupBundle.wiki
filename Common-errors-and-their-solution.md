@@ -9,12 +9,15 @@ In the UI the error looks like the following
 
 ## Solution
 
-Edit the Controller/EasyBackupController.php
-1. remove the line ` $manifest['git'] = str_replace(PHP_EOL, '', exec(self::CMD_GIT_HEAD));`.
-2. change the lines 
+Edit the Controller/EasyBackupController.php:
+Remove the line ` $manifest['git'] = str_replace(PHP_EOL, '', exec(self::CMD_GIT_HEAD));`.
+
+Change the lines 
 `$cmd = self::CMD_GIT_HEAD;`
 `$status[$cmd] = exec($cmd);` 
+
 to 
+
 `$cmd = self::CMD_GIT_HEAD;`
 `$status[$cmd] = '';`
 
