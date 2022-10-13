@@ -1,4 +1,4 @@
-Because I have recently received several issues and mails about environment-specific problems, I have recorded some possible solutions on this wiki page.
+Because I have recently received several issues and mails about environment-specific problems in older version (< 1.2), I have recorded some possible solutions on this wiki page.
 
 # Failed to touch (create) file easy_backup.log or directory easy_backup
 
